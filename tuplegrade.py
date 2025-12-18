@@ -1,0 +1,6 @@
+tup=("C","D","A","B","B","A")
+print(tup.count("A"))
+list1=list(tup)
+print(type(list1))
+list1.sort()
+print(list1)

@@ -1,0 +1,7 @@
+f=open("textfile.txt", "r+")
+
+f.write("abc")
+data=f.read()
+print(data) 
+f.close()
+           

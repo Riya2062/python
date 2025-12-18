@@ -1,0 +1,6 @@
+abco file
+extract file data from tihsHello, World!,1234
+Hello, World!,1234
+Hello, World!,1234
+Hello, World!,1234
+Hello, World!,1234
